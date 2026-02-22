@@ -1,0 +1,16 @@
+# Log files
+*.log
+troubleshoot-output.txt
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Sensitive data
+passwords.txt
+credentials.txt
