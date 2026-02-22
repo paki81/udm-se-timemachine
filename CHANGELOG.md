@@ -1,55 +1,55 @@
 # Changelog
 
-Tutte le modifiche importanti a questo progetto saranno documentate in questo file.
+All notable changes to this project will be documented in this file.
 
 ## [1.0.0] - 2024-11-02
 
-### Aggiunto
-- Script di setup iniziale (`setup-samba-timemachine.sh`)
-- Sistema di persistenza con on_boot.d (`install-persistent.sh`)
-- Script on-boot per mantenere configurazione dopo aggiornamenti firmware
-- Script di verifica completo (`verify-setup.sh`)
-- Script di troubleshooting (`troubleshoot.sh`)
-- Script di disinstallazione (`uninstall.sh`)
-- Documentazione completa in italiano (README.md)
-- Guida rapida in italiano (QUICK-START-IT.md)
+### Added
+- Initial setup script (`setup-samba-timemachine.sh`)
+- Persistence system with on_boot.d (`install-persistent.sh`)
+- On-boot script to maintain configuration after firmware updates
+- Complete verification script (`verify-setup.sh`)
+- Troubleshooting script (`troubleshoot.sh`)
+- Uninstallation script (`uninstall.sh`)
+- Complete documentation in English (README.md)
+- Quick start guide (QUICK-START.md)
 
-### Caratteristiche
-- Configurazione Samba ottimizzata per Time Machine
-- Supporto VFS fruit per compatibilità macOS
-- Discovery automatico tramite Avahi/mDNS
-- Protocollo SMB3 per prestazioni e sicurezza
-- Limite dimensione backup configurabile
-- Persistenza attraverso aggiornamenti firmware UDM SE
-- Sistema di backup automatico configurazioni
-- Logging completo per troubleshooting
+### Features
+- Samba configuration optimized for Time Machine
+- VFS fruit support for macOS compatibility
+- Automatic discovery via Avahi/mDNS
+- SMB3 protocol for performance and security
+- Configurable backup size limit
+- Persistence across UDM SE firmware updates
+- Automatic configuration backup system
+- Comprehensive logging for troubleshooting
 
-### Compatibilità
+### Compatibility
 - UniFi Dream Machine SE (UDM SE)
-- UniFi OS 3.x e successivi
-- macOS 10.15 (Catalina) e successivi
+- UniFi OS 3.x and later
+- macOS 10.15 (Catalina) and later
 - Samba 4.x
 - Avahi 0.7+
 
-### Note
-- Testato su UDM SE con firmware UniFi OS 3.2.7
-- Testato con macOS Sonoma 14.x
-- Backup iniziale può richiedere diverse ore
-- Consigliato lasciare almeno 200GB liberi sul disco
+### Notes
+- Tested on UDM SE with firmware UniFi OS 3.2.7
+- Tested with macOS Sonoma 14.x
+- Initial backup may take several hours
+- Recommended to leave at least 200GB free on the drive
 
-## [Prossime Versioni]
+## [Upcoming Versions]
 
-### Pianificato per 1.1.0
-- [ ] Supporto multi-utente
-- [ ] Configurazione quote per utente
-- [ ] Script di monitoraggio automatico spazio disco
-- [ ] Notifiche quando spazio disco basso
-- [ ] Supporto per più share Time Machine
-- [ ] Interfaccia web per gestione (opzionale)
+### Planned for 1.1.0
+- [ ] Multi-user support
+- [ ] Per-user quota configuration
+- [ ] Automatic disk space monitoring script
+- [ ] Notifications when disk space is low
+- [ ] Support for multiple Time Machine shares
+- [ ] Web interface for management (optional)
 
-### In Considerazione
-- [ ] Supporto UDM Pro (non solo SE)
-- [ ] Backup automatico configurazione su cloud
-- [ ] Integrazione con UniFi Protect
-- [ ] Supporto NFS oltre a SMB
-- [ ] Container Docker alternativo
+### Under Consideration
+- [ ] UDM Pro support (not just SE)
+- [ ] Automatic configuration backup to cloud
+- [ ] Integration with UniFi Protect
+- [ ] NFS support in addition to SMB
+- [ ] Alternative Docker container
